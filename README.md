@@ -14,7 +14,7 @@ Write the article here using Markdown.
 
 Commit to `main` (or merge a pull request). Pelican discovers the file automatically, lists it by date in Articles, and shows the latest three on the home page. Category and tags are optional. Upload illustrations to `content/images` and reference them with `![Description]({static}/images/filename.png)`.
 
-To revise an article, edit its existing Markdown file in `content/`. Keep its category and slug stable to preserve the published address. If changing a title that has no explicit slug, add a `Slug:` line containing the old URL’s filename without `.html`. Edit the profile in `content/pages/about.md`.
+To revise an article, edit its existing Markdown file in `content/`. Keep its category and slug stable to preserve the published address. If changing a title that has no explicit slug, add a `Slug:` line containing the old URL’s filename without `.html`. Update education and work experience in [the About page source](content/pages/about.md). Keep the newest entry first within each section.
 
 ## GitHub Pages
 

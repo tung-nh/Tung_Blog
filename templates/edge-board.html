@@ -1,0 +1,25 @@
+<svg viewBox="0 0 360 245" role="img" aria-labelledby="board-title board-desc">
+  <title id="board-title">Inside a real-time edge AI system</title>
+  <desc id="board-desc">Sensor samples flow to an AI accelerator, which reads model weights and buffers from memory. Each sample has a deadline for its output.</desc>
+  <defs>
+    <pattern id="pins" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="3" height="7" fill="#b9cb95"/></pattern>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 8 4 0 8z" fill="#d9eda0"/></marker>
+  </defs>
+  <g font-family="system-ui,sans-serif" fill="#f1f5df">
+    <text x="16" y="28" font-size="17">Sensor input</text>
+    <g stroke="#d9eda0" fill="none" stroke-width="2">
+      <path d="M16 45h10l4 -6 5 12 5 -9 4 3h57v24" marker-end="url(#arrow)"/>
+      <path d="M181 109h38" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+      <path d="M101 146v22h111" marker-end="url(#arrow)"/>
+    </g>
+    <rect x="41" y="71" width="119" height="76" rx="3" fill="url(#pins)"/>
+    <rect x="28" y="79" width="145" height="60" rx="6" fill="#d9eda0"/>
+    <g text-anchor="middle" fill="#193d32"><text x="100" y="104" font-size="20" font-weight="650">Compute</text><text x="100" y="125" font-size="15">AI accelerator</text></g>
+    <rect x="227" y="79" width="120" height="60" rx="5" fill="#234a3c" stroke="#a9bf9f"/>
+    <g text-anchor="middle"><text x="287" y="104" font-size="19">Memory</text><text x="287" y="125" font-size="14">Weights + buffers</text></g>
+    <text x="222" y="174" font-size="16">Output</text>
+    <path d="M16 199h327" stroke="#789383" stroke-dasharray="2 5"/>
+    <path d="M16 193v12m327 -12v12" stroke="#d9eda0" stroke-width="2"/>
+    <text x="16" y="227" font-size="15">Sample arrives</text><text x="343" y="227" text-anchor="end" font-size="15">Output deadline</text>
+  </g>
+</svg>

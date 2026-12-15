@@ -29,8 +29,8 @@ h1, h2, h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; 
 .intro { color: var(--mute); max-width: 46ch; font-size: 1.12rem }
 .button { display: inline-flex; align-items: center; gap: 1.4rem; background: var(--ink); color: white; padding: .55rem 1rem; border-radius: 3px }
 figure { background: #193d32; color: #d7ec95; padding: 1.4rem; border-radius: 4px }
-.plot { padding: 10% 0; background-image: linear-gradient(#ffffff12 1px, transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px); background-size: 20px 20px; border: 1px solid #ffffff22 }
-svg { display: block; width: 100% }
+.plot { padding: .5rem 0; background-image: linear-gradient(#ffffff12 1px, transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px); background-size: 20px 20px; border: 1px solid #ffffff22 }
+.plot svg { display: block; width: 100% }
 figcaption { padding-top: 1rem; gap: .5rem; font-size: .72rem }
 .sectionhead { padding: 1.5rem 0; border-top: 2px solid var(--ink) }
 .sectionhead h2 { font-size: 2.45rem; letter-spacing: -.045em }
@@ -61,4 +61,15 @@ footer.bar { margin-top: 3rem; padding: 1.5rem 0 2rem; border-top: 1px solid var
   .entry time { grid-column: 1 / -1 }
   .bar, nav { gap: .8rem }
   .sectionhead h2 { font-size: 2rem }
+}
+.profile ol { list-style: none; padding: 0 0 0 1.1rem; margin: 1.8rem 0 }
+.profile li { position: relative; border-left: 1px solid #9db4a5; padding: 0 0 1.9rem 1.5rem }
+.profile li:last-child { border-color: transparent; padding-bottom: 0 }
+.profile li::before { content: ""; position: absolute; top: .45rem; left: -.35rem; width: .63rem; height: .63rem; background: var(--green); border-radius: 50% }
+.profile li p { margin: 0; color: var(--mute) }
+.profile li em { color: var(--green); font: normal .85rem/1.5 "IBM Plex Mono", monospace }
+.profile li strong { display: inline-block; font: 500 1.55rem/1.25 Georgia, serif; color: var(--ink); margin: .25rem 0 }
+@media (max-width: 700px) {
+  .hero figure { padding: .65rem }
+  .hero figcaption { padding: .65rem .25rem 0 }
 }

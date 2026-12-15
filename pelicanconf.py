@@ -1,33 +1,20 @@
-AUTHOR = 'Tung Nguyen'
-SITENAME = 'Tung Nguyen'
-SITEURL=''
-PATH = 'content'
-TIMEZONE = 'Asia/Ho_Chi_Minh'
-DEFAULT_LANG = 'en'
-ARTICLE_PATHS = ['embedded_systems', 'digital_design', 'automotive','programming']
-ARTICLE_URL = '{category}/{slug}.html'
-ARTICLE_SAVE_AS = '{category}/{slug}.html'
-FEED_ALL_ATOM = None
-CATEGORY_FEED_ATOM = None
-TRANSLATION_FEED_ATOM = None
-AUTHOR_FEED_ATOM = None
-AUTHOR_FEED_RSS = None
-CACHE_CONTENT = True
-LOAD_CONTENT_CACHE = True
-CHECK_MODIFIED_METHOD = 'md5'
-GZIP_CACHE = False
-CONTENT_CACHING_LAYER = 'generator'
-WITH_FUTURE_DATES = False
-THEME = 'themes/notmyidea'
-THEME_TEMPLATES_OVERRIDES = ['templates']
-STATIC_PATHS = ['images','static']
-DEFAULT_PAGINATION = 10
-DISPLAY_CATEGORIES_ON_MENU = True
-DISPLAY_PAGES_ON_MENU = True
-
-SOCIAL = (
-    ('<i class="fab fa-github"></i> GitHub', 'https://github.com/tungnguyen1610'),
-    ('<i class="fab fa-linkedin"></i> LinkedIn', 'https://www.linkedin.com/in/tungbud/'),
-    ('<i class="fas fa-envelope"></i> Email', 'mailto:nguyenhoangtung1610@gmail.com'),
-)
-
+AUTHOR = "Tung Nguyen"
+SITENAME = "Hoang Tung Nguyen"
+SITEURL = ""
+RELATIVE_URLS = True
+PATH = "content"
+TIMEZONE = "Europe/Paris"
+DEFAULT_LANG = "en"
+ARTICLE_EXCLUDES = ["pages", "images", "static"]
+USE_FOLDER_AS_CATEGORY = False
+DEFAULT_CATEGORY = "Articles"
+# Existing articles keep their original category-based permalinks.
+ARTICLE_URL = ARTICLE_SAVE_AS = "{category}/{slug}.html"
+PAGE_URL = PAGE_SAVE_AS = "{slug}.html"
+STATIC_PATHS = ["images", "static"]
+THEME = "themes/simple"
+THEME_TEMPLATES_OVERRIDES = ["templates"]
+DEFAULT_PAGINATION = False
+DIRECT_TEMPLATES = ["index", "archives"]
+FEED_ALL_ATOM = CATEGORY_FEED_ATOM = TRANSLATION_FEED_ATOM = None
+AUTHOR_FEED_ATOM = AUTHOR_FEED_RSS = None

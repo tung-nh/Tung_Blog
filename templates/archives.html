@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block title %}Articles · {{ SITENAME }}{% endblock %}
+{% block content %}<div class="sectionhead archive"><h1>Articles</h1></div>{% set items = articles %}{% include "list.html" %}{% endblock %}

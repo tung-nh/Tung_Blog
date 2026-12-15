@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ SITENAME }}{% endblock %}</title>
+<link rel="stylesheet" href="{{ SITEURL }}/static/css/journal.css">
+{% if FEED_ALL_ATOM %}<link rel="alternate" type="application/atom+xml" title="Articles" href="{{ SITEURL }}/{{ FEED_ALL_ATOM }}">{% endif %}
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="{{ SITEURL }}/"><span class="mark" aria-hidden="true">∿</span> Tung Nguyen</a><nav aria-label="Main"><a href="{{ SITEURL }}/archives.html">Articles</a><a href="{{ SITEURL }}/about.html">About</a></nav></div></header>
+<main id="main" class="wrap">{% block content %}{% endblock %}</main>
+<footer class="wrap bar"><span>Hoang Tung Nguyen</span><nav aria-label="Contact"><a href="mailto:tungnh1610@gmail.com">Email</a><a href="https://www.linkedin.com/in/tungbud/">LinkedIn ↗</a></nav></footer>
+</body></html>

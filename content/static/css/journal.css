@@ -62,13 +62,22 @@ footer.bar { margin-top: 3rem; padding: 1.5rem 0 2rem; border-top: 1px solid var
   .bar, nav { gap: .8rem }
   .sectionhead h2 { font-size: 2rem }
 }
-.profile ol { list-style: none; padding: 0 0 0 1.1rem; margin: 1.8rem 0 }
-.profile li { position: relative; border-left: 1px solid #9db4a5; padding: 0 0 1.9rem 1.5rem }
-.profile li:last-child { border-color: transparent; padding-bottom: 0 }
-.profile li::before { content: ""; position: absolute; top: .45rem; left: -.35rem; width: .63rem; height: .63rem; background: var(--green); border-radius: 50% }
-.profile li p { margin: 0; color: var(--mute) }
-.profile li em { color: var(--green); font: normal .85rem/1.5 "IBM Plex Mono", monospace }
-.profile li strong { display: inline-block; font: 500 1.55rem/1.25 Georgia, serif; color: var(--ink); margin: .25rem 0 }
+.profile { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); column-gap: 1.5rem }
+.profile > p:first-child, .profile h2 { grid-column: 1 / -1 }
+.profile > p:first-child { margin: 0; max-width: 62ch }
+.profile h2 { margin: 2.8rem 0 0; padding-bottom: .7rem; border-bottom: 2px solid var(--ink) }
+.profile h3 { grid-column: 2; padding-top: 1.4rem; font-size: 1.55rem }
+.profile p:has(> em:only-child) { grid-column: 1; margin: 0; padding-top: 1.4rem; color: var(--green) }
+.profile p em { font: normal .84rem/1.5 "IBM Plex Mono", monospace }
+.profile h3 + p, .profile h3 + p + p { grid-column: 2; margin: .35rem 0 0 }
+.profile p strong { font-weight: 600 }
+.profile h3 + p + p { color: var(--mute); margin-bottom: 1.2rem }
+.profile p + p:has(> em), .profile p + p:has(> em) + h3 { border-top: 1px solid var(--line) }
+@media (max-width: 700px) {
+  .profile { display: block }
+  .profile p:has(> em:only-child) { padding-top: 1rem }
+  .profile h3, .profile p + p:has(> em) + h3 { border: 0; padding-top: .25rem }
+}
 @media (max-width: 700px) {
   .hero figure { padding: .65rem }
   .hero figcaption { padding: .65rem .25rem 0 }
